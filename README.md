@@ -20,14 +20,14 @@ The widget counts the days since your last session, and gets louder the longer y
 
 ![A week off the gym, day by day: grey, light green, pale yellow, red, dark red, then green again](img/a-week-off.webp)
 
-| Days since you went | The card | What it might say |
-|---|---|---|
-| 0 | green | "Done for today." · "Logged. Future you says thanks." |
-| 1 and 2 | calm | "On track." · "Recovery counts." |
-| 3 | yellow card | "Yellow card. Never miss twice." · "One more day = red. Go today." |
-| 4 and 5 | red card | "Red card. Shoes on, 20 min counts." · "Bag by the door. Go." |
-| 6 and on | dark red, and kind | "8 days. No guilt, just go for 20 min." · "Comeback starts with one session." |
-| back after a red | green | "Comeback. Back in the game." |
+| Days since you went | The card says |
+|---|---|
+| 0 | "Done for today." |
+| 1 and 2 | "Recovery counts." |
+| 3 | "Yellow card. Never miss twice." |
+| 4 and 5 | "Bag by the door. Go." |
+| 6 and on | "8 days. No guilt, just go for 20 min." |
+| back after a red | "Comeback. Back in the game." |
 
 - **Tap "Went"** on the widget, in the app, on the notification or on the Quick Settings tile: green at once. You have 5 seconds to undo.
 - **Rest days count.** In the app, tap a day under "Last 30 days" to mark it "Went" or "Rest", or clear it.
