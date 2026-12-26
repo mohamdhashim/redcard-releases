@@ -18,7 +18,7 @@ Needs Android 10 or newer.
 
 The widget counts the days since your last session, and gets louder the longer you stay away:
 
-![A week off the gym, day by day: grey, light green, pale yellow, red, dark red, then green again](img/a-week-off.webp)
+![A week off the gym, day by day: grey, light green, pale yellow, red, dark red, then green again](img/week-by-day.webp)
 
 | Days since you went | The card says |
 |---|---|
