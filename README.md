@@ -14,13 +14,41 @@ Needs Android 10 or newer.
 
 ## How it works
 
-- **Day 1 and 2** after a session: calm. Recovery counts.
-- **Day 3:** yellow card. **Day 4 and 5:** red card. **Day 6 on:** dark red, and the tone turns kind.
+![RedCard on the home screen and in the app](img/phones.webp)
+
+The widget counts the days since your last session, and gets louder the longer you stay away:
+
+![A week off the gym, day by day: grey, light green, pale yellow, red, dark red, then green again](img/a-week-off.webp)
+
+| Days since you went | The card | What it might say |
+|---|---|---|
+| 0 | green | "Done for today." · "Logged. Future you says thanks." |
+| 1 and 2 | calm | "On track." · "Recovery counts." |
+| 3 | yellow card | "Yellow card. Never miss twice." · "One more day = red. Go today." |
+| 4 and 5 | red card | "Red card. Shoes on, 20 min counts." · "Bag by the door. Go." |
+| 6 and on | dark red, and kind | "8 days. No guilt, just go for 20 min." · "Comeback starts with one session." |
+| back after a red | green | "Comeback. Back in the game." |
+
 - **Tap "Went"** on the widget, in the app, on the notification or on the Quick Settings tile: green at once. You have 5 seconds to undo.
-- **Fix a day:** in the app, tap a day under "Last 30 days" to mark it "Went" or "Rest", or clear it.
-- **Your fighter**, Kazu or Layth, stands on the card. He gets stronger with every session and lets himself go when you skip; one session brings him back. Prefer it plain? Choose "Just the card" in Settings. With Layth you can also turn on an Arabic verse by al-Mutanabbi.
+- **Rest days count.** In the app, tap a day under "Last 30 days" to mark it "Went" or "Rest", or clear it.
 - **Reminders:** up to 3 a day, before your gym time, never between 23:00 and 08:00. They stop once today is logged.
 - **Red lock screen** (optional, off until you turn it on in Settings): from the red card on, your lock screen turns red with the day count, until you log.
+
+### Pick your fighter
+
+A fighter stands on your card. He gets stronger with every session you keep, and lets himself go when you skip: by day 10 he is a perfect ball. One session and he is back in shape. Prefer it plain? Choose "Just the card" in Settings.
+
+**Kazu**, the ronin:
+
+![Kazu's 15 moods, from waiting for your first day to a perfect ball on day 10, and how he grows over three months](img/kazu.webp)
+
+**Layth** (ليث), the warrior-poet, with a falcon that eats along with him:
+
+![Layth's 15 moods with a line of al-Mutanabbi for each, and how he grows over three months](img/layth.webp)
+
+With Layth you can also turn on **Arabic verses by al-Mutanabbi** on the widget (Settings → "Arabic verse on the widget"). He answers each day with a line:
+
+![Layth's widget on days 3, 5 and 8, and after a session, each with a verse](img/verses.webp)
 
 ## Install
 
