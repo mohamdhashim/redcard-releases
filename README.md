@@ -89,7 +89,7 @@ RedCard can't check for updates itself: it has no internet permission, on purpos
 **Automatically, with Obtainium.** Obtainium is a free, open-source app that installs updates straight from GitHub.
 
 1. Get Obtainium from [its releases page](https://github.com/ImranR98/Obtainium/releases) or from F-Droid.
-2. Open it, tap **Add app**, and paste `https://github.com/mohamdhashim/redcard-releases`.
+2. In RedCard, open **Settings → Get the latest version** (from 0.5.2). Obtainium opens with RedCard filled in. Or open Obtainium, tap **Add app**, and paste `https://github.com/mohamdhashim/redcard-releases`.
 3. Tap **Add**. If RedCard is already installed, Obtainium finds it.
 
 Obtainium checks for new versions in the background and tells you when one is out. Tap it to update.

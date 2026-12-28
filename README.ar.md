@@ -89,7 +89,7 @@
 **تلقائيًا، عبر Obtainium.** Obtainium تطبيق مجاني ومفتوح المصدر يثبّت التحديثات مباشرة من GitHub.
 
 1. احصل على Obtainium من [صفحة إصداراته](https://github.com/ImranR98/Obtainium/releases) أو من F-Droid.
-2. افتحه، اضغط **Add app** (إضافة تطبيق)، والصق `https://github.com/mohamdhashim/redcard-releases`.
+2. في RedCard افتح **Settings ← Get the latest version** (من الإصدار 0.5.2). سيفتح Obtainium وفيه RedCard جاهزًا. أو افتح Obtainium، اضغط **Add app** (إضافة تطبيق)، والصق `https://github.com/mohamdhashim/redcard-releases`.
 3. اضغط **Add** (إضافة). إذا كان RedCard مثبتًا لديك بالفعل، فسيجده Obtainium.
 
 يتحقق Obtainium من الإصدارات الجديدة في الخلفية ويخبرك عند صدور أي منها. اضغط على الإشعار للتحديث.
